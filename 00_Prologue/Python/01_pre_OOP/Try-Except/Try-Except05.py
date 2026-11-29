@@ -18,3 +18,5 @@ except Exception:
     print("알맞은 점수를 입력하세요.")
 else:
     print(f"점수: {score}점")
+
+# 'except Exception as e:'로 작성하면 발생한 예외 객체를 e 변수로 참조할 수 있다.
